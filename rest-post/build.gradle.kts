@@ -3,7 +3,7 @@ plugins {
     id("io.freefair.lombok") version "8.6"
     id("application")
     //id("com.gradleup.shadow") version "9.3.0"
-    id("distribution")
+    //id("distribution")
 }
 
 group = "uce.edu.ec"
