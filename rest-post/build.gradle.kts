@@ -1,5 +1,9 @@
 plugins {
     id("java")
+    id("io.freefair.lombok") version "8.6"
+    id("application")
+    //id("com.gradleup.shadow") version "9.3.0"
+    id("distribution")
 }
 
 group = "uce.edu.ec"
@@ -12,6 +16,10 @@ val weldVersion ="6.0.4.Final"
 val hibernateVersion = "7.4.1.Final"
 val restEasyVersion = "7.0.2.Final"
 val deltaSpikeVersion ="2.0.1"
+
+application {
+    mainClass.set("uce.edu.ec.RestPostMain") // Cambia esto por el paquete y clase real de tu app
+}
 
 dependencies {
     //json: Encargado de transformar a json
