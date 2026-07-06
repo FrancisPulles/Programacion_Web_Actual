@@ -56,3 +56,10 @@ sourceSets{
         )
     }
 }
+tasks.jar {
+    manifest {
+        attributes(
+            "Main-Class" to "uce.edu.ec.RestPostMain"
+        )
+    }
+}
